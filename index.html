@@ -1,0 +1,260 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Geet Sekhon</title>
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="Geet Sekhon is a mechanical engineering student at the University of Toronto who designs, machines and tests parts, with a focus on biomedical engineering.">
+<meta property="og:title" content="Geet Sekhon, mechanical engineering student">
+<meta property="og:description" content="Machined parts, CAD projects and knee cartilage research.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%232c1a8f'/%3E%3Ccircle cx='16' cy='16' r='10' fill='%23d5d8de'/%3E%3Ccircle cx='16' cy='10.5' r='2.6' fill='%232c1a8f'/%3E%3C/svg%3E">
+<style>
+/* Violet comes from the layout dye on the pneumatic piston; steel and red from the same part. */
+@font-face{font-family:Archivo;src:url(fonts/archivo.woff2) format("woff2");font-weight:100 900;font-stretch:62% 125%;font-display:swap}
+:root{color-scheme:light;--dye:#2c1a8f;--steel:#d5d8de;--ink:#1f1d29;--soft:#565364;--rule:#cfd0d8;--gut:clamp(20px,5vw,64px)}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:24px}
+body{margin:0;background:#fff;color:var(--ink);font:17px/1.6 Archivo,"Helvetica Neue",Arial,sans-serif;overflow-x:clip}
+.in{max-width:1240px;margin:auto;padding-inline:var(--gut)}
+h1,h2,h3{margin:0;font-stretch:118%;font-weight:700;line-height:1.08;letter-spacing:-.015em;text-wrap:balance}
+h2{font-size:clamp(30px,4.4vw,52px)}
+h3{font-size:clamp(23px,2.6vw,32px)}
+p{margin:0;max-width:62ch}
+img{display:block;width:100%;height:auto}
+a{color:inherit;text-underline-offset:.2em;text-decoration-thickness:1px}
+a:hover{text-decoration-thickness:2px}
+:focus-visible{outline:3px solid #e2513a;outline-offset:3px}
+figure{margin:0}
+figcaption{margin-top:10px;font-size:14px;line-height:1.45;color:var(--soft)}
+button{font:inherit;cursor:pointer}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+
+<style>
+.hero{background:var(--dye);color:#fff}
+.hero nav{display:flex;flex-wrap:wrap;gap:4px 28px;padding-top:18px}
+.hero nav a{padding:10px 0;text-decoration:none;font-weight:500}
+.hero nav a:hover{text-decoration:underline}
+.top{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,.85fr);gap:24px 48px;align-items:center;padding-block:28px 56px}
+h1{font-size:clamp(52px,9.6vw,124px);line-height:.94;font-weight:760;font-stretch:125%;letter-spacing:-.035em}
+.top p{margin-top:28px;font-size:clamp(18px,1.7vw,21px);line-height:1.5;max-width:34em}
+.links{display:flex;flex-wrap:wrap;gap:12px 28px;align-items:center;margin-top:32px}
+.btn{display:inline-flex;align-items:center;min-height:48px;padding:0 22px;background:#fff;color:var(--dye);font-weight:650;text-decoration:none;border:0}
+.btn:hover{background:var(--steel)}
+.engine{justify-self:center;width:100%;max-width:430px;text-align:center}
+.engine svg{display:block;width:100%;height:auto;max-height:66vh;overflow:visible;touch-action:pan-y;cursor:grab;user-select:none}
+.engine svg:active{cursor:grabbing}
+.engine button{background:none;border:0;color:#fff;min-height:44px;padding:0 12px;text-decoration:underline;text-underline-offset:.2em}
+@media(max-width:760px){.hero nav{column-gap:18px;font-size:16px}.top{grid-template-columns:minmax(0,1fr);padding-block:20px 32px}.engine{max-width:300px}}
+</style>
+<header class="hero" id="top">
+ <div class="in">
+  <nav aria-label="Main"><a href="#research">Research</a><a href="#projects">Projects</a><a href="#experience">Experience</a><a href="#contact">Contact</a></nav>
+  <div class="top">
+   <div>
+    <h1>Geet Sekhon</h1>
+    <p>I’m a mechanical engineering student at the University of Toronto. I design parts, machine them, and like working where engineering meets healthcare.</p>
+    <div class="links"><a class="btn" href="mailto:geet.sekhon@mail.utoronto.ca">Email me</a><a href="https://www.linkedin.com/in/geetsekhon">LinkedIn</a></div>
+   </div>
+   <div class="engine">
+    <svg id="eng" viewBox="60 40 300 470" role="img" aria-label="Drawing of the pneumatic piston Geet machined. The flywheel turns and the cylinder rocks as the rod moves.">
+     <defs>
+      <linearGradient id="al"><stop offset="0" stop-color="#9fa4af"/><stop offset=".22" stop-color="#fafbfc"/><stop offset=".6" stop-color="#d5d8de"/><stop offset="1" stop-color="#8d929e"/></linearGradient>
+      <linearGradient id="st"><stop offset="0" stop-color="#6d7079"/><stop offset=".5" stop-color="#8b8e97"/><stop offset="1" stop-color="#5b5e67"/></linearGradient>
+     </defs>
+     <g id="fly"><circle cx="210" cy="345" r="118" fill="#a9adb7"/><circle cx="210" cy="345" r="103" fill="#bfc3cb"/><path d="M210 227A118 118 0 0 1 292 260L281.5 270.5A103 103 0 0 0 210 242Z" fill="#c23a2e"/></g>
+     <rect x="176" y="62" width="68" height="420" fill="url(#st)"/>
+     <path d="M100 480H320V506H100Z" fill="#74777f"/><path d="M100 480H320V486H100Z" fill="#a4a8b1"/>
+     <g id="disc"><circle cx="210" cy="345" r="66" fill="#eceef1"/><circle cx="210" cy="345" r="66" fill="none" stroke="#a9adb7" stroke-width="3"/><circle cx="210" cy="345" r="9" fill="#8b8e97"/></g>
+     <g id="rod"><rect x="-8" y="-170" width="16" height="165" fill="url(#al)"/><rect x="-15" y="-26" width="30" height="46" rx="3" fill="url(#al)"/><circle r="12" fill="#25242b"/><circle r="5" fill="#55545e"/></g>
+     <g id="cyl"><path d="M-42 -52H42V68H-42Z" fill="url(#al)"/><path d="M-37 68H37V134H-37Z" fill="url(#al)"/><path d="M-42 64H42V74H-42ZM-41 84H41V96H-41ZM-41 104H41V116H-41ZM-42 124H42V142H-42Z" fill="#4a2fd0"/><path d="M-26 64H-14V142H-26Z" fill="#fff" opacity=".22"/><circle r="21" fill="#25242b"/><path d="M0-10 8.7-5V5L0 10-8.7 5V-5Z" fill="#5c5b66"/></g>
+    </svg>
+    <button id="spin" type="button">Spin the flywheel</button>
+   </div>
+  </div>
+ </div>
+</header>
+
+<main>
+<style>
+.res{background:#000;color:#fff;padding-block:clamp(64px,9vw,112px)}
+.res .lead{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:24px 64px;align-items:start}
+.res .lead p+p{margin-top:1em}
+.cells{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(6px,1.4vw,18px);margin-block:clamp(36px,5vw,64px)}
+.res figcaption{color:#b9b8c4}
+.find{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:40px 64px;align-items:center}
+.find dl{margin:0}.find dt{font-weight:700;font-size:20px;font-stretch:108%}.find dd{margin:4px 0 24px;max-width:56ch;color:#dcdbe4}
+.res .btn{margin-top:4px}
+dialog{border:0;padding:0;width:min(1500px,96vw);max-width:none;max-height:94vh;overflow:auto;background:#fff}
+dialog::backdrop{background:rgb(0 0 0/.8)}
+dialog form{position:sticky;top:0;left:0;background:#fff;border-bottom:1px solid var(--rule)}
+dialog form button{min-height:48px;padding:0 20px;background:none;border:0;color:var(--dye);font-weight:650}
+dialog img{min-width:1000px}
+@media(max-width:760px){.res .lead,.find{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="res" id="research">
+ <div class="in">
+  <div class="lead">
+   <h2>Growing a stand&#8209;in for knee cartilage</h2>
+   <div>
+    <p>Knee osteoarthritis has no cure yet, and the human cartilage needed to test new treatments is hard to get. In the Young Lab at U of T, I developed a repeatable way to make agarose gels with living cells inside, as a standard model for cartilage research.</p>
+    <p>The gels are meant to go into joint-on-a-chip devices, where potential treatments can be tested under mechanical load. My work was funded by an NSERC Undergraduate Student Research Award.</p>
+   </div>
+  </div>
+  <div class="cells">
+   <figure><img src="img/cells-live.webp" width="375" height="376" alt="Microscope image of a gel cut in half with live cells glowing green"><figcaption>Live cells</figcaption></figure>
+   <figure><img src="img/cells-dead.webp" width="375" height="376" alt="The same gel with dead cells glowing red"><figcaption>Dead cells</figcaption></figure>
+   <figure><img src="img/cells-nuclear.webp" width="375" height="376" alt="The same gel with cell nuclei glowing blue"><figcaption>Cell nuclei</figcaption></figure>
+  </div>
+  <div class="find">
+   <figure><img src="img/portrait.webp" width="1070" height="908" loading="lazy" alt="Geet standing beside her research poster, Fabrication of Knee Cartilage Mimics using Fibroblast-Embedded Agarose Gel"><figcaption>Presenting the poster at U of T, with co-authors Kara Walz and Edmond Young</figcaption></figure>
+   <div>
+    <dl>
+     <dt>Cast at 40 °C</dt><dd>Warm enough to keep the agarose liquid, cool enough for the cells to tolerate.</dd>
+     <dt>Mix by hand with a pipette tip</dt><dd>Drawing the mixture up and down in the pipette made it set too early.</dd>
+     <dt>Cut the gel in half before staining</dt><dd>The stain then reaches the centre, which showed live cells throughout.</dd>
+     <dt>95% success over 50 gels</dt><dd>I ran the protocol as a designed experiment and wrote it up as a standard procedure for the lab.</dd>
+    </dl>
+    <button class="btn" id="open" type="button">View the poster</button>
+   </div>
+  </div>
+ </div>
+ <dialog id="poster" aria-label="Research poster"><form method="dialog"><button>Close poster</button></form><img src="img/poster.webp" width="1816" height="1221" loading="lazy" alt="Full research poster: introduction, methods, results, conclusion and future work"></dialog>
+</section>
+
+<style>
+.proj{padding-block:clamp(64px,9vw,112px) 0}
+.proj h2{color:var(--dye)}
+article{display:grid;grid-template-columns:repeat(12,minmax(0,1fr));gap:28px clamp(20px,3vw,40px);align-items:center;padding-block:clamp(44px,6vw,80px)}
+article+article{border-top:1px solid var(--rule)}
+article h3{color:var(--dye)}
+article p{margin-top:14px}
+.used{color:var(--soft);font-size:15px}
+.t{grid-column:span 5}.w7{grid-column:span 7}.duo{grid-column:span 7;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;align-items:end}
+.main-first{grid-template-columns:minmax(0,1.35fr) minmax(0,1fr)}
+.paper img{border:1px solid var(--rule)}
+.pair{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 clamp(28px,5vw,72px);border-top:1px solid var(--rule)}
+.pair article{display:block;border:0}.pair img{aspect-ratio:4/3;object-fit:cover}.pair h3{margin-top:22px}
+@media(min-width:761px){.flip .t{order:2}}
+@media(max-width:760px){.t,.w7,.duo{grid-column:1/-1}.pair{grid-template-columns:minmax(0,1fr)}.pair article+article{border-top:1px solid var(--rule)}}
+</style>
+<section class="proj" id="projects">
+ <div class="in">
+  <h2>Projects</h2>
+
+  <article id="cell-scale-adaptor">
+   <div class="t"><h3>Cell scale adaptor</h3>
+    <p>The Young Lab’s test stand needed a part to connect its 5 kg load cell. I designed an aluminum adaptor in SolidWorks, checked it for loads up to 20 N, and machined it on a manual mill and drill press.</p>
+    <p class="used">SolidWorks, mill, drill press, GD&amp;T</p></div>
+   <div class="duo">
+    <figure><img src="img/adaptor-installed.webp" width="940" height="1400" loading="lazy" alt="Machined aluminum adaptor installed above a load cell"><figcaption>Installed on the stand, outlined in red</figcaption></figure>
+    <figure class="paper"><img src="img/adaptor-drawing.webp" width="690" height="654" loading="lazy" alt="SolidWorks drawing of the adaptor with four views and dimensions"><figcaption>SolidWorks drawing</figcaption></figure>
+   </div>
+  </article>
+
+  <article id="pneumatic-piston" class="flip">
+   <div class="t"><h3>Pneumatic piston</h3>
+    <p>I machined this working piston from isometric engineering drawings, using a lathe and drill press to hit the dimensions and fits the moving parts needed.</p>
+    <p>It’s the one you can spin at the top of this page.</p>
+    <p class="used">Lathe, drill press, reading technical drawings</p></div>
+   <div class="duo">
+    <figure><img src="img/piston-front.webp" width="960" height="1282" loading="lazy" alt="Pneumatic piston with aluminum cylinder, steel column and flywheel"></figure>
+    <figure><img src="img/piston-back.webp" width="960" height="1283" loading="lazy" alt="The same piston seen from the other side"></figure>
+   </div>
+  </article>
+
+  <article id="wheelchair-handle">
+   <div class="t"><h3>Wheelchair handle extension</h3>
+    <p>I designed and built a handle extension for a client, in association with the Tetra Society. It clamps onto the wheelchair’s frame and raises the push handles, with foam grips at the top.</p>
+    <p>I led the project with the UTBionic club, using client feedback and stress tests to improve each version and halving the cost along the way.</p>
+    <p class="used">SolidWorks, 3D printing, mill, drill press</p></div>
+   <div class="duo main-first">
+    <figure><img src="img/wheelchair-finished.webp" width="902" height="1064" loading="lazy" alt="Blue wheelchair with two tall metal handle extensions clamped to its back frame, each with a black foam grip"><figcaption>The finished extension on a wheelchair</figcaption></figure>
+    <figure class="paper"><img src="img/wheelchair-sketch.webp" width="1080" height="860" loading="lazy" alt="Hand sketch of two telescoping handles with labels for grips, locking button and pipe clamp"><figcaption>Early concept sketch</figcaption></figure>
+   </div>
+  </article>
+
+  <article id="cinematography-robot" class="flip">
+   <div class="t"><h3>Cinematography robot arm</h3>
+    <p>A low-cost camera arm for amateur filmmakers, designed with three other mechanical engineering students. We compared products on the market, turned what filmmakers told us into specifications, and modelled the arm on a geared rail base.</p>
+    <p class="used">SolidWorks, bill of materials, clearance and motion checks</p></div>
+   <figure class="w7 paper"><img src="img/robot.webp" width="980" height="764" loading="lazy" alt="SolidWorks model of a multi-axis robot arm on a rail-mounted base"><figcaption>SolidWorks assembly</figcaption></figure>
+  </article>
+
+  <div class="pair">
+   <article id="asthma-inhaler"><figure><img src="img/inhaler.webp" width="1020" height="720" loading="lazy" alt="SolidWorks model of an asthma inhaler body"></figure><h3>Asthma inhaler</h3><p>A 3D model of an inhaler body, built from its functional requirements.</p><p class="used">SolidWorks</p></article>
+   <article id="phragmites"><figure><img src="img/phragmites.webp" width="1211" height="1211" loading="lazy" alt="AI-generated picture of a hand-turned auger pulling roots from the ground"></figure><h3>Phragmites removal device</h3><p>A low-cost prototype for pulling out an invasive reed, built with five other engineering students. The picture is an AI-generated image of the concept.</p><p class="used">Prototyping, mechanical design</p></article>
+  </div>
+ </div>
+</section>
+
+<style>
+.exp{background:var(--steel);padding-block:clamp(64px,9vw,112px)}
+.exp h2{color:var(--dye);margin-bottom:36px}
+.job{display:grid;grid-template-columns:minmax(0,3fr) minmax(0,4fr) minmax(0,5fr);gap:6px 36px;padding-block:24px;border-top:1px solid #a9adb7}
+.job h3{font-size:20px;line-height:1.3;letter-spacing:0;font-stretch:105%}
+.job span{display:block}
+.job p{max-width:52ch}
+@media(max-width:860px){.job{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="exp" id="experience">
+ <div class="in">
+  <h2>Experience</h2>
+  <div class="job"><div>May to August 2026</div><div><h3>Summer research student</h3><span>Young Lab, University of Toronto</span></div><p>Developed the cartilage gel protocol, imaged cells by fluorescence microscopy, and designed and machined the cell scale adaptor.</p></div>
+  <div class="job"><div>May to August 2025</div><div><h3>Manufacturing intern</h3><span>GTEK MFG and Tools, Brampton</span></div><p>Made SolidWorks models and tolerance stack-ups for machined parts, worked with senior engineers on designs that were easier to make, and reorganized the drawing and BOM files.</p></div>
+  <div class="job"><div>September 2026 to now</div><div><h3>Project director</h3><span>Club for Undergraduate Biomedical Engineering</span></div><p>Plan and coordinate the club’s hardware projects and build research and company partnerships.</p></div>
+  <div class="job"><div>August 2025 to December 2026</div><div><h3>Project lead</h3><span>UTBionic</span></div><p>Led the wheelchair handle extension from client feedback to the finished build.</p></div>
+  <div class="job"><div>2024 to 2029 (expected)</div><div><h3>BASc in Mechanical Engineering, with PEY Co-op</h3><span>University of Toronto</span></div><p>Minors in bioengineering and engineering business. Also comfortable with Python, MATLAB and Minitab.</p></div>
+ </div>
+</section>
+</main>
+
+<style>
+footer{background:var(--dye);color:#fff;padding-block:clamp(64px,9vw,112px)}
+footer p{margin-top:18px;font-size:19px}
+footer .big{display:inline-block;margin-top:30px;font-size:clamp(19px,3.4vw,40px);font-weight:650;font-stretch:112%;overflow-wrap:anywhere;line-height:1.2}
+</style>
+<footer id="contact">
+ <div class="in">
+  <h2>Get in touch</h2>
+  <p>I’m looking for a mechanical engineering co-op for 2027.</p>
+  <a class="big" href="mailto:geet.sekhon@mail.utoronto.ca">geet.sekhon@mail.utoronto.ca</a>
+  <p><a href="https://www.linkedin.com/in/geetsekhon">linkedin.com/in/geetsekhon</a></p>
+ </div>
+</footer>
+
+<script>
+{
+const $=i=>document.getElementById(i),svg=$('eng'),still=matchMedia('(prefers-reduced-motion:reduce)').matches;
+// Oscillating engine: the cylinder pivots at P, the crank pin circles C.
+const P=[210,118],C=[210,345],R=44;
+let a=.6,v=0,raf=0,last=0,drag=null;
+function draw(){
+ const x=C[0]+R*Math.sin(a),y=C[1]-R*Math.cos(a),t=Math.atan2(P[0]-x,y-P[1])*180/Math.PI,d=a*180/Math.PI;
+ $('fly').setAttribute('transform',`rotate(${d} ${C})`);
+ $('disc').setAttribute('transform',`rotate(${d} ${C})`);
+ $('rod').setAttribute('transform',`translate(${x} ${y}) rotate(${t})`);
+ $('cyl').setAttribute('transform',`translate(${P}) rotate(${t})`);
+}
+function step(now){
+ const dt=Math.min(.05,(now-last)/1000);last=now;
+ if(!drag){a+=v*dt;v*=Math.exp(-.55*dt)}
+ draw();
+ raf=drag||Math.abs(v)>.04?requestAnimationFrame(step):0;
+}
+function go(){if(!raf){last=performance.now();raf=requestAnimationFrame(step)}}
+const ang=e=>{const m=svg.getScreenCTM().inverse(),p=new DOMPoint(e.clientX,e.clientY).matrixTransform(m);return Math.atan2(p.x-C[0],C[1]-p.y)};
+svg.addEventListener('pointerdown',e=>{drag={a:ang(e),t:e.timeStamp};v=0;svg.setPointerCapture(e.pointerId);go()});
+svg.addEventListener('pointermove',e=>{if(!drag)return;const n=ang(e);let d=n-drag.a;d=Math.atan2(Math.sin(d),Math.cos(d));a+=d;
+ const dt=(e.timeStamp-drag.t)/1000;if(dt>0)v=Math.max(-22,Math.min(22,.6*v+.4*d/dt));drag={a:n,t:e.timeStamp}});
+for(const n of['pointerup','pointercancel'])svg.addEventListener(n,()=>{drag=null;if(still)v=0});
+$('spin').addEventListener('click',()=>{if(still){a+=.8;draw()}else{v=Math.min(22,v+9);go()}});
+draw();if(!still){v=5;go()}
+$('open').addEventListener('click',()=>$('poster').showModal());
+$('poster').addEventListener('click',e=>{if(e.target===$('poster'))$('poster').close()});
+}
+</script>
+</body>
+</html>
